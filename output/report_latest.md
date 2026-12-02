@@ -1,1 +1,1 @@
-**No stories met the criteria for a concise Forsyth County local‑news post.**
+After reviewing the feed, none of the items qualify as timely, Forsyth‑County‑specific news that would interest local residents (major developments, road closures, schools, public safety, etc.). No posts are needed at this time.
