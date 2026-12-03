@@ -1,1 +1,6 @@
-After reviewing the feed, none of the items qualify as timely, Forsyth‑County‑specific news that would interest local residents (major developments, road closures, schools, public safety, etc.). No posts are needed at this time.
+**🛍️ Major Clothing Chain Closing All Georgia Stores**  
+The chain announced it will shutter every location in the state after filing for Chapter 11 bankruptcy in November. Forsyth County shoppers should expect the nearest store to close soon—plan ahead for your wardrobe needs.  
+
+🔗 https://patch.com/georgia/cumming  
+
+*#ForsythNews #ShopLocal #Bankruptcy*
