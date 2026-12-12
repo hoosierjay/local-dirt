@@ -1,1 +1,1 @@
-After reviewing the list, none of the items meet the criteria for a Forsyth County‑focused news post (major development, road closures, schools, public safety, etc.). No posts are needed.
+After reviewing the items, none contain current, Forsyth‑County‑specific news that meets the criteria (major developments, road closures, schools, public safety actions, etc.). Therefore, there are no posts to publish at this time.
