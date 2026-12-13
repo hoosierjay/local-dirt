@@ -1,1 +1,1 @@
-After reviewing the items, none contain current, Forsyth‑County‑specific news that meets the criteria (major developments, road closures, schools, public safety actions, etc.). Therefore, there are no posts to publish at this time.
+**No news items met the criteria for a concise Forsyth County local‑news post.**
