@@ -1,6 +1,3 @@
-**New Fine‑Dining Spot Opens in Forsyth County**  
-Fleming’s Prime Steakhouse & Wine Bar has opened its doors in the heart of Georgia, bringing upscale steakhouse fare – think crispy goat‑cheese bites, beef carpaccio and shrimp Louie salad – to local diners. A great new option for date nights, celebrations or a special weekend treat.  
-
-🔗 https://patch.com/georgia/cumming  
-
-*#ForsythCounty #NewRestaurant #Steakhouse*
+**🚨 Major Road Incident 🚨**  
+A 4‑vehicle pile‑up on I‑75 has left 1 person dead and 3 injured. Several Marietta Police officers responding to the crash also suffered minor injuries. Stay alert for traffic delays and avoid the area if possible.  
+🔗 https://patch.com/georgia/cumming
