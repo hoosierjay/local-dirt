@@ -1,7 +1,7 @@
 {
   "project": "Local Dirt Forsyth County",
-  "started_at": "2026-12-14T09:37:50+00:00",
-  "finished_at": "2026-12-14T09:38:08+00:00",
+  "started_at": "2026-12-15T15:35:06+00:00",
+  "finished_at": "2026-12-15T15:35:24+00:00",
   "item_count": 7,
   "error_count": 0,
   "checked_source_count": 3,
@@ -20,33 +20,33 @@
     {
       "source": "Forsyth County Sheriff's Office",
       "refresh_minutes": 300,
-      "checked_at": "2026-12-14T09:37:53+00:00"
+      "checked_at": "2026-12-15T15:35:08+00:00"
     },
     {
       "source": "Appen Media Group (Forsyth Herald)",
       "refresh_minutes": 120,
-      "checked_at": "2026-12-14T09:38:05+00:00"
+      "checked_at": "2026-12-15T15:35:20+00:00"
     },
     {
       "source": "Patch Cumming",
       "refresh_minutes": 120,
-      "checked_at": "2026-12-14T09:38:08+00:00"
+      "checked_at": "2026-12-15T15:35:24+00:00"
     }
   ],
   "skipped_sources": [],
   "items": [
     {
-      "id": "1388857868979b549392bac3",
+      "id": "2bae1615956f6f01d51dc139",
       "source": "Patch Cumming",
       "source_scope": "local",
       "category": "news",
       "item_type": "listing_or_page",
       "title": "Cumming, GA Patch - Breaking News, Local News, Events, Schools, Weather, Sports and Shopping",
       "url": "https://patch.com/georgia/cumming",
-      "published": "2026-12-08T21:10:19Z",
-      "fetched_at": "2026-12-14T09:38:06+00:00",
+      "published": "2026-12-14T23:53:27Z",
+      "fetched_at": "2026-12-15T15:35:21+00:00",
       "matched_keywords": [],
-      "text": "New Steakhouse Offers Fine Dining Experience In Heart Of GA: See Where\nCrispy goat cheese bites, beef carpaccio and shrimp louie salad are served at Fleming's Prime Steakhouse and Wine Bar in Georgia."
+      "text": "1 Killed, 3 Injured In 4-Vehicle Pileup On I-75 In GA\nMultiple police officers with Marietta Police also suffered minor injuries while responding to the fatal crash, the department said."
     },
     {
       "id": "2d471d0faa1af91866c7d208",
@@ -57,7 +57,7 @@
       "title": "Appeals court rejects previous ruling in Sandy Springs police records suit — Appen Media Group",
       "url": "https://www.appenmediagroup.com/news/2025/3/15/appeals-court-rejects-previous-ruling-in-sandy-springs-police-records-suit",
       "published": "2025-03-14T14:25:00-0400",
-      "fetched_at": "2026-12-14T09:37:58+00:00",
+      "fetched_at": "2026-12-15T15:35:13+00:00",
       "matched_keywords": [],
       "text": "Appeals court rejects previous ruling in Sandy Springs police records suit\nThe Georgia Court of Appeals ruled March 13 that a lower-court decision favoring the City of Sandy Springs in an Open Records lawsuit was premature.\nThe ruling is a setback for Sandy Springs and its practice of tailoring police reports released to the public to include nothing but the barest of data.\nResponding to the ruling, Sandy Springs Mayor Rusty Paul said the appellate court’s procedural determination does not affec"
     },
@@ -70,7 +70,7 @@
       "title": "Alpharetta native Sarah Coyne joins Appen reporting team — Appen Media Group",
       "url": "https://www.appenmediagroup.com/news/2025/3/15/alpharetta-native-sarah-coyne-joins-appen-reporting-team",
       "published": "2025-02-18T12:24:00-0500",
-      "fetched_at": "2026-12-14T09:38:03+00:00",
+      "fetched_at": "2026-12-15T15:35:18+00:00",
       "matched_keywords": [],
       "text": "Alpharetta native Sarah Coyne joins Appen reporting team\nAppen Media Group announced Feb. 14 that Sarah Coyne will join its staff as a reporter. Coyne will immediately begin covering local government and business in North Fulton. She will report to Carl Appen, director of content and development, and will be based in Alpharetta.\n“Having an Alpharetta native come home to cover her community is a special gift for us,” Appen said. “Sarah hit the ground running this week already covering some heavy "
     },
@@ -83,22 +83,22 @@
       "title": "Appen Media, Decaturish to launch print newspaper — Appen Media Group",
       "url": "https://www.appenmediagroup.com/news/2025/2/10/appen-media-decaturish-to-launch-print-newspaper",
       "published": "2025-02-10T16:00:55-0500",
-      "fetched_at": "2026-12-14T09:38:04+00:00",
+      "fetched_at": "2026-12-15T15:35:19+00:00",
       "matched_keywords": [],
       "text": "Appen Media, Decaturish to launch print newspaper\nDecaturish.com, a trusted source for hyperlocal news in Decatur and surrounding communities, will launch a new publication, Decaturish Ink. The newspaper will provide readers with high-quality, in-depth journalism in a professionally designed print and digital format.\nWith the same commitment to transparency and thoughtful reporting, Decaturish Ink will elevate community storytelling by featuring long-form articles, profiles of local leaders, art"
     },
     {
-      "id": "96063ea52122d3dac4a20a3a",
+      "id": "2a9ab06452aa47ba24ef6289",
       "source": "Patch Cumming",
       "source_scope": "local",
       "category": "news",
       "item_type": "listing_or_page",
-      "title": "Cumming Events Calendar for December 14, 2026 - Cumming, GA Patch",
+      "title": "Cumming Events Calendar for December 15, 2026 - Cumming, GA Patch",
       "url": "https://patch.com/georgia/cumming/calendar",
       "published": null,
-      "fetched_at": "2026-12-14T09:38:08+00:00",
+      "fetched_at": "2026-12-15T15:35:24+00:00",
       "matched_keywords": [],
-      "text": "Events and Things to Do in Cumming, GA\nMonday, December 14\nNights of Lights · 5:00 pm 235 Castleberry Road, Cumming GA, 235 Castleberry Road, Cumming, GA, Cumming, GA\n235 Castleberry Road, Cumming GA, 235 Castleberry Road, Cumming, GA, Cumming, GA\nFree GED Classes · 6:00 pm Cumming Elementary, 540 Dahlonega Street, Cumming, GA, Cumming, GA\nCumming Elementary, 540 Dahlonega Street, Cumming, GA, Cumming, GA\nCentral's Got Talent - PAC · 6:30 pm Forsyth Central High, Cumming, GA\nForsyth Central High"
+      "text": "Events and Things to Do in Cumming, GA\nTuesday, December 15\nTurn Sweet Dreams Into Second Chances 9:00 am PeachSkinSheets HQ, 1225 Old Alpharetta Rd, Alpharetta, GA, 30005\nPeachSkinSheets HQ, 1225 Old Alpharetta Rd, Alpharetta, GA, 30005\nNights of Lights · 5:00 pm 235 Castleberry Road, Cumming GA, 235 Castleberry Road, Cumming, GA, Cumming, GA\n235 Castleberry Road, Cumming GA, 235 Castleberry Road, Cumming, GA, Cumming, GA\nPlanning Board Meeting · 5:00 pm Cumming GA, Cumming, GA\nCumming GA, Cumm"
     },
     {
       "id": "96c6fde82f58577a777cf141",
@@ -109,7 +109,7 @@
       "title": "Appen Media Group",
       "url": "https://www.appenmediagroup.com",
       "published": null,
-      "fetched_at": "2026-12-14T09:37:54+00:00",
+      "fetched_at": "2026-12-15T15:35:10+00:00",
       "matched_keywords": [
         "Forsyth County"
       ],
@@ -124,7 +124,7 @@
       "title": "Home",
       "url": "https://www.forsythsheriff.org",
       "published": null,
-      "fetched_at": "2026-12-14T09:37:53+00:00",
+      "fetched_at": "2026-12-15T15:35:08+00:00",
       "matched_keywords": [],
       "text": "File Online\nFile an Incident Report\nPay a Citation\nRequest Public Records\nRequest a Vacation Check\nSubmit an Employee Complaint or Compliment"
     }
