@@ -1,3 +1,8 @@
-**🚨 Major Road Incident 🚨**  
-A 4‑vehicle pile‑up on I‑75 has left 1 person dead and 3 injured. Several Marietta Police officers responding to the crash also suffered minor injuries. Stay alert for traffic delays and avoid the area if possible.  
-🔗 https://patch.com/georgia/cumming
+**🏃‍♀️ Community 5K to Benefit Scholarships & Fight Food Insecurity**  
+Join the 11th Annual *Dashing Through the Square* 5K on Dec. 16! All proceeds support local scholarships and help combat food insecurity across Forsyth County. Lace‑up, run (or walk) the square, and make a difference for our neighbors.  
+
+🗓 Date: December 16, 2026  
+📍 Location: Downtown Cumming (exact route on the event page)  
+💲 Registration: [Patch Cumming – Event Calendar](https://patch.com/georgia/cumming/calendar)  
+
+#ForsythStrong #CommunityRun #GiveBack
