@@ -1,1 +1,4 @@
-After reviewing the list, none of the items meet the criteria for a Forsyth‑County‑focused news post (major development, road closures, schools, public safety, etc.). No suitable stories were found to share.
+**🛡️ Local Heroes Bring Holiday Cheer!**  
+Veterans and first‑responders from Warrior Refuge handed out Christmas gifts to children across Forsyth County this weekend. The nonprofit’s “Season of Service” effort brightened dozens of families and reminded us how strong our community spirit is. 🎁✨  
+
+Read more: https://patch.com/georgia/cumming
