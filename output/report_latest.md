@@ -1,5 +1,7 @@
-**📚 GA School Report Card – Forsyth County Schools**  
-Georgia’s new “Report Card” grades local schools on mastery, progress, gap‑closing and college‑readiness.  Forsyth County’s scores are now public – see how our elementary, middle and high schools stacked up.  
-🔗 https://patch.com/georgia/cumming  
+**🎄 Nights of Lights – 5 PM, Dec 22**  
+Join the community for a festive drive‑through light display at 235 Castleberry Road. Bring the family, snap some photos, and enjoy holiday music as the neighborhood sparkles.  
+🔗 https://patch.com/georgia/cumming/calendar  
 
-*(Only story that directly impacts Forsyth residents – education grades.)*
+**🎭 “Christmas with Cailini” – 9 PM, Dec 22**  
+Catch a special holiday performance at the School Street Playhouse (101 School St). Local talent will bring classic Christmas cheer to the stage—perfect for a cozy night out.  
+🔗 https://patch.com/georgia/cumming/calendar
