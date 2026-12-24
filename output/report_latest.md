@@ -1,4 +1,3 @@
-**🎄 Holiday Lights in Cumming – Tonight!**  
-Don’t miss the “Nights of Lights” celebration starting at 5 p.m. tonight at 235 Castleberry Road. Bring the family for festive decorations, music, and holiday cheer right in the heart of Cumming.  
-
-🔗 More details: https://patch.com/georgia/cumming/calendar
+**Holiday Closure – Christmas Eve (Dec 24, 2026)**  
+Cumming City Hall and most municipal offices will be closed on Christmas Eve. Plan ahead for any permits, payments or service requests—those will resume on Monday, Dec 27. 🎄🕒  
+More details: https://patch.com/georgia/cumming/calendar
