@@ -1,8 +1,4 @@
-**🎄 Holiday Lights & Closures in Cumming (Dec 26‑27, 2026) – Stay In the Loop!**  
-- **Dec 25:** All city offices and many businesses closed for Christmas Day.  
-- **Dec 26, 5 PM:** *Nights of Lights* kicks off at **235 Castleberry Rd.** – enjoy festive displays, music, and holiday treats right in the heart of Cumming.  
-- **Dec 27:** No major events listed (check back for updates).  
+**💰 New Georgia Child‑Care Subsidy – Up to $9,000 per Child!**  
+Low‑income families in Forsyth County could qualify for a $9,000 per‑child subsidy to help stay‑at‑home parents cover expenses. The program targets working families who need extra support. Check eligibility and apply now!  
 
-Plan your weekend, support local vendors, and keep the holiday spirit shining bright!  
-
-🔗 Full calendar: https://patch.com/georgia/cumming/calendar
+🔗 https://patch.com/georgia/cumming
