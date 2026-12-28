@@ -1,4 +1,7 @@
-**💰 New Georgia Child‑Care Subsidy – Up to $9,000 per Child!**  
-Low‑income families in Forsyth County could qualify for a $9,000 per‑child subsidy to help stay‑at‑home parents cover expenses. The program targets working families who need extra support. Check eligibility and apply now!  
+**📚 Free GED Classes – Dec 28, 6 PM @ Cumming Elementary**  
+Boost your future with a free GED class right here in town. Open to anyone 18+. Sign‑up at the school office.  
+🔗 https://patch.com/georgia/cumming/calendar  
 
-🔗 https://patch.com/georgia/cumming
+**🍻 NoFo Brew Co. – Dec 30, 4 PM @ 6150 Georgia 400 Suite A/B**  
+Kick off the weekend with a tasting at NoFo Brew’s Cumming taproom. Local brews, live music, and a relaxed vibe. Bring friends!  
+🔗 https://patch.com/georgia/cumming/calendar
