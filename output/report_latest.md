@@ -1,1 +1,1 @@
-**No local Forsyth County news items met the selection criteria.**
+After reviewing the list, none of the items meet the criteria for a Forsyth County‑focused news feed (they’re either about other cities, generic company announcements, or non‑news resources). No posts are needed at this time.
